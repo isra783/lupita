@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>bienvenido PTS</title>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #18ced8, #6daea9);
+        }
+
+        ul {
+            background-color: #02bdf6;
+            padding: 15px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 style="text-align: center;">
+        sistema de administracion de personas
+    </h1>
+
+    <div>
+        <div>{{ msg1 }}</div>
+        <div>{{ msg2 }}</div>
+        <div>{{ nombre }}</div>
+    </div>
+
+    <div style="background-color: dodgerblue; padding: 20px; border-radius: 10px;">
+        El numero de personas es : {{ no_personas }}
+    </div>
+
+    <div>
+        <ul>
+            {% for x in personas %}
+                <li>
+                    Persona {{ x.id }} : {{ x.nombre }} :
+                    <a href="/detalle_x/{{ x.id }}">ver detalle</a>
+                </li>
+            {% endfor %}
+        </ul>
+    </div>
+
+   <div style="background-color: #08c8a5; padding: 20px; border-radius: 10px;">
+        Crea una nueva persona :
+       <a href="nuevapersona/"> Agregar persona </a>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Nueva persona </title>
+     <style>
+        body {
+            background: linear-gradient(135deg, #d291ea, #f1eeee);
+        }
+    </style>
+</head>
+<body>
+
+     <h1 style="text-align: center;">
+         Ingreso  de persona
+     </h1>
+      <form method="POST">
+         {{form_p}}
+          <button type="submit"> guardar Persona </button>
+          {% csrf_token %}
+      </form>
+
+</body>
+</html>
