@@ -1,10 +1,35 @@
 from django.core.exceptions import ValidationError
+from django.core.validators import RegexValidator
 from django.utils import timezone
 
 from django.db import models
 
 
 # Create your models here.
+class Telefono(models.Model):
+    numero = models.CharField(
+        max_length=10,
+        validators=[
+            RegexValidator(
+                regex=r'^\d{10}$',
+                message="El número debe tener exactamente 10 dígitos numéricos."
+            )
+        ],
+        unique=True  # opcional, si no quieres números repetidos
+    )
+    tipo_CHOICES =[
+        ('C','Casa o domicilio'),
+        ('p','personal '),
+        ('t','trabajo')
+    ]
+    tipo = models.CharField(
+        max_length=1,
+        choices=tipo_CHOICES,
+    )
+
+    def __str__(self):
+        return f'{self.numero}'
+
 
 class Domicilio(models.Model):
     calle = models.CharField(max_length=100)
@@ -44,7 +69,7 @@ class Persona(models.Model):  # lo unico que cambia es el nombre de la clase mod
 
     direccion = models.ForeignKey(Domicilio, on_delete=models.SET_NULL, null=True)
     #direccion = models.ForeignKey(Domicilio, on_delete=models.CASCADE, null=True)  elimina toda la fila de la dependiete cuando borras de la independiente
-
+    telefono = models.ForeignKey(Telefono, on_delete=models.CASCADE, null=True)
 
     def __str__(self):
         return f'Persona  {self.nombre} {self.apellido}'
