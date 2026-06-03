@@ -23,10 +23,21 @@ from personas.views import detallepersona
 
 from personas.views import nuevaPersona
 
+from personas.views import eliminarpersona,editarpersona
+
+from personas.views import export_to_excel
+
+from personas.views import buscarpersona
+
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('veneno/',Bienvenido,name='home'),
     path('detalle_x/<int:id>/',detallepersona),
     path('veneno/nuevapersona/',nuevaPersona),
+    path('eliminar/<int:id>/',eliminarpersona),
+    path('editar/<int:id>/',editarpersona),
+    path('exportar/',export_to_excel,name='exportar excel'),
+    path("buscar/",buscarpersona, name="buscarpersona")
+
 
 ]

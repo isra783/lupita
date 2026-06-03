@@ -4,16 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d73eb667-5c57-45d8-a28d-fee8e53b070b" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/GIG_2026_P.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sap/personas/Templates/personas/detalle.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sap/personas/Templates/personas/nuevo.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sap/webapp/Templates/bienvenido.html" afterDir="false" />
+    <list default="true" id="d73eb667-5c57-45d8-a28d-fee8e53b070b" name="Changes" comment="..">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sap/personas/Templates/personas/detalle.html" beforeDir="false" afterPath="$PROJECT_DIR$/sap/personas/Templates/personas/detalle.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sap/personas/Templates/personas/nuevo.html" beforeDir="false" afterPath="$PROJECT_DIR$/sap/personas/Templates/personas/nuevo.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sap/personas/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/sap/personas/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sap/personas/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/sap/personas/views.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sap/sap/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/sap/sap/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sap/webapp/Templates/bienvenido.html" beforeDir="false" afterPath="$PROJECT_DIR$/sap/webapp/Templates/bienvenido.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -30,6 +28,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;JhunniorLema&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/isra783/lupita.git&quot;,
+    &quot;accountId&quot;: &quot;44b7878c-6305-4166-9452-e82c7a327a8f&quot;
+  }
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 3
 }</component>
@@ -42,6 +52,7 @@
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
     &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;Python.views.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
@@ -73,10 +84,68 @@
       <workItem from="1777388888338" duration="6527000" />
       <workItem from="1777475963479" duration="5420000" />
       <workItem from="1777900231513" duration="6189000" />
+      <workItem from="1777993953651" duration="6606000" />
+      <workItem from="1778080752585" duration="5721000" />
+      <workItem from="1778505540108" duration="6101000" />
+      <workItem from="1778599066111" duration="5851000" />
+      <workItem from="1778684733667" duration="97000" />
+      <workItem from="1778684908556" duration="927000" />
+      <workItem from="1778687297350" duration="24000" />
+      <workItem from="1778687421204" duration="14000" />
+      <workItem from="1778687564045" duration="9000" />
+      <workItem from="1778687736832" duration="27000" />
+      <workItem from="1778687824704" duration="10000" />
+      <workItem from="1778688173087" duration="17000" />
+      <workItem from="1778688254744" duration="74000" />
+      <workItem from="1778688924295" duration="25000" />
+      <workItem from="1778689503953" duration="9000" />
+      <workItem from="1778689563022" duration="23000" />
+      <workItem from="1778690102056" duration="22000" />
+      <workItem from="1778690324832" duration="135000" />
+      <workItem from="1778691014223" duration="12000" />
+      <workItem from="1778691113673" duration="64000" />
+      <workItem from="1778691739472" duration="91000" />
+      <workItem from="1778692166442" duration="79000" />
+      <workItem from="1778692321235" duration="31000" />
+      <workItem from="1778692527914" duration="39000" />
+      <workItem from="1778693277411" duration="31000" />
+      <workItem from="1778693347446" duration="28000" />
+      <workItem from="1778693477192" duration="33000" />
+      <workItem from="1778693549794" duration="8000" />
+      <workItem from="1778693584169" duration="10000" />
+      <workItem from="1779807697724" duration="7000" />
+      <workItem from="1779898479503" duration="2946000" />
+      <workItem from="1780319894457" duration="4642000" />
+      <workItem from="1780413760551" duration="5498000" />
+      <workItem from="1780499694248" duration="5914000" />
     </task>
+    <task id="LOCAL-00001" summary="..">
+      <option name="closed" value="true" />
+      <created>1777998173010</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1777998173010</updated>
+    </task>
+    <task id="LOCAL-00002" summary="..">
+      <option name="closed" value="true" />
+      <created>1777998795191</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1777998795191</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value=".." />
+    <option name="LAST_COMMIT_MESSAGE" value=".." />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/GIG_2026_P$views.coverage" NAME="views Coverage Results" MODIFIED="1779900044157" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/sap/personas" />
   </component>
 </project>

@@ -1,9 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>bienvenido PTS</title>
-
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+          integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+          crossorigin="anonymous" referrerpolicy="no-referrer"/>
+    <title>Bienvenido PTS</title>
     <style>
         body {
             background: linear-gradient(135deg, #18ced8, #6daea9);
@@ -16,37 +24,111 @@
         }
     </style>
 </head>
+<h1 class="text-center text lg-start text-uppercase fs-3 fst-italic text-light  ">Sistema de administración de
+    personas</h1>
 
 <body>
-    <h1 style="text-align: center;">
-        sistema de administracion de personas
-    </h1>
 
-    <div>
-        <div>{{ msg1 }}</div>
-        <div>{{ msg2 }}</div>
-        <div>{{ nombre }}</div>
+<div class="container ">
+    <div class="row text-center">
+
+        <!--        <div class="col order-md-first text-center ">-->
+        <div class="col-md-4">
+            <div style="background-color: #e49a9a; padding: 8px; border-radius: 4px;">
+                <h1 class="fst-italic fs-6">El número de personas es: {{ no_personas }}</h1>
+            </div>
+        </div>
+
+        <!--        <div class="col col-md-8 col-lg-6">-->
+        <div class="col-md-4">
+            <div style="background-color: #2ba9ff; padding: 8px; border-radius: 4px;">
+                <p class="fw-bold">Crea una nueva persona:</p>
+                <a href="nuevapersona/"><i class="fa-solid fa-person-circle-plus fa-shake fa-2xl"
+                                           style="color: rgb(255, 212, 59);"></i></a>
+            </div>
+        </div>
+
+        <!--        <div class="col order-md-last">-->
+        <div class="col-md-4">
+            <div style="background-color: #ecf6f5; padding: 8px; border-radius: 6px;">
+                <a href="/exportar/"> <i class="fa-solid fa-file-excel fa-fade fa-2xl"
+                                         style="color: rgb(41,202,32);"></i></a>
+
+            </div>
+        </div>
     </div>
+</div>
 
-    <div style="background-color: dodgerblue; padding: 20px; border-radius: 10px;">
-        El numero de personas es : {{ no_personas }}
+<h2>Buscar Persona por Apellido</h2>
+<form method="post" action="{% url 'buscarpersona' %}" class="mb-3">
+    {% csrf_token %}
+    <div class="mb-3">
+        <label for="apellido" class="form-label">Apellido:</label>
+        <input type="text" name="apellido" id="apellido" class="form-control">
     </div>
+    <button type="submit" class="btn btn-primary">Buscar</button>
+</form>
 
-    <div>
-        <ul>
+{% if resultados %}
+<h2>Resultados:</h2>
+<table class="table table-striped">
+    <thead>
+    <tr>
+        <th>Nombre</th>
+        <th>Apellido</th>
+        <th>Email</th>
+    </tr>
+    </thead>
+    <tbody>
+    {% for persona in resultados %}
+    <tr>
+        <td>{{ persona.nombre }}</td>
+        <td>{{ persona.apellido }}</td>
+        <td>{{ persona.email }}</td>
+    </tr>
+    {% empty %}
+    <tr>
+        <td colspan="3">No se encontraron personas con ese apellido.</td>
+    </tr>
+    {% endfor %}
+    </tbody>
+</table>
+{% endif %}
+
+<!--   <div class="container">&ndash;&gt;-->
+<div class="row justify-content-center">
+    <div class="col-md-10 table-responsive-md">
+        <table class="table table-light table-sm mt-3 fst-italic fs-6 table-bordered mx-auto" style="width:80%;">
+            <thead class="table-danger">
+            <tr>
+                <th class="table-dark">Id</th>
+                <th>Nombre</th>
+                <th>Email</th>
+                <th>Detalle</th>
+                <th>Editar</th>
+                <th>Eliminar</th>
+            </tr>
+            </thead>
+            <tbody>
             {% for x in personas %}
-                <li>
-                    Persona {{ x.id }} : {{ x.nombre }} :
-                    <a href="/detalle_x/{{ x.id }}">ver detalle</a>
-                </li>
-            {% endfor %}
-        </ul>
-    </div>
+            <tr style="border:3px solid black;">
+                <td class="table-warning">{{ x.id }}</td>
+                <td>{{ x.nombre }} {{ x.apellido }}</td>
+                <td>{{ x.email }}</td>
 
-   <div style="background-color: #08c8a5; padding: 20px; border-radius: 10px;">
-        Crea una nueva persona :
-       <a href="nuevapersona/"> Agregar persona </a>
+                <td><a href="/detalle_x/{{ x.id }}"><i class="fa-regular fa-address-book fa-bounce"
+                                                       style="color: rgb(177, 151, 252);"></i></a></td>
+                <td><a href="/editar/{{ x.id }}"><i class="fa-solid fa-user-pen fa-beat fa-lg"
+                                                    style="color: rgb(99, 230, 190);"></i></a></td>
+                <td><a href="/eliminar/{{ x.id }}"><i class="fa-solid fa-user-xmark fa-fade fa-xl"
+                                                      style="color: rgb(227, 9, 9);"></i></a></td>
+            </tr>
+            {% endfor %}
+            </tbody>
+        </table>
     </div>
+</div>
+
 
 </body>
 </html>
